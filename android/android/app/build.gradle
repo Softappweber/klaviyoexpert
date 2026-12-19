@@ -1,12 +1,12 @@
 plugins { id 'com.android.application' }
 android {
-    namespace 'com.solods.singo'
+    namespace 'com.solods.watchhub'
     compileSdk 34
     defaultConfig {
-        applicationId "com.solods.singo"
+        applicationId "com.solods.watchhub"
         minSdk 21
         targetSdk 34
-        versionCode 1797714492
+        versionCode 1797716427
         versionName "1.0"
     }
     compileOptions {

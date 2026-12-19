@@ -1,5 +1,5 @@
-# Singo
+# WatchHub
 
-Built via WebToApp (Mic Edition).
+Built via WebToApp.
 
 Go to the Actions tab to download your APK.
